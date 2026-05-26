@@ -1,4 +1,4 @@
-package net.tamao.LearningMod;
+package net.tamao.learningmod;
 
 import java.util.List;
 
